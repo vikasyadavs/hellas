@@ -1,0 +1,28 @@
+#!/bin/bash
+
+# Gradle wrapper script for Unix/Linux
+
+if [[ -z "$JAVA_HOME" ]]; then
+  if [ -x "/usr/libexec/java_home" ]; then
+    export JAVA_HOME="$(/usr/libexec/java_home)"
+  elif [ -x "/usr/bin/java" ]; then
+    export JAVA_HOME="$(dirname "$(dirname "$(readlink -f "$(which java)")")")"
+  fi
+fi
+
+if [ -z "$JAVA_HOME" ]; then
+  echo "ERROR: JAVA_HOME is not set and could not be determined."
+  exit 1
+fi
+
+GRADLE_VERSION="8.2"
+GRADLE_HOME="${JAVA_HOME%/*}/gradle"
+GRADLE_BIN="${GRADLE_HOME}/bin/gradle"
+GRADLE_WRAPPER="${PWD}/gradle/wrapper/gradle-wrapper.jar"
+
+if [ ! -f "$GRADLE_WRAPPER" ]; then
+  echo "ERROR: Gradle wrapper not found at $GRADLE_WRAPPER"
+  exit 1
+fi
+
+"$JAVA_HOME/bin/java" -jar "$GRADLE_WRAPPER" "$@"

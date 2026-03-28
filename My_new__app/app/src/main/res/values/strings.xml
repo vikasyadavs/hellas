@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Todo</string>
+    <string name="add_todo">Add Todo</string>
+    <string name="todo_title">Title</string>
+    <string name="todo_description">Description</string>
+    <string name="todo_date">Date</string>
+    <string name="todo_time">Time</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="sync_calendar">Sync with Calendar</string>
+    <string name="sync_drive">Save to Drive</string>
+    <string name="call">Call</string>
+    <string name="record_call">Record Call</string>
+    <string name="no_phone">No phone number detected</string>
+    <string name="google_sign_in">Sign in with Google</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="permission_message">This feature requires permission. Please grant it in settings.</string>
+    <string name="settings">Settings</string>
+    <string name="notification_channel_name">Todo Reminders</string>
+    <string name="notification_channel_description">Notifications for todo reminders</string>
+
+    <!-- Google Sign-In -->
+    <!-- Replace with your actual Web Client ID from Google Cloud Console -->
+    <string name="server_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
+
+    <!-- Drive scopes -->
+    <string name="drive_scopes">https://www.googleapis.com/auth/drive.file</string>
+</resources>

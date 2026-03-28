@@ -1,0 +1,79 @@
+═══════════════════════════════════════════════════════════════════
+                    BEFORE YOU BUILD - CHECKLIST
+═══════════════════════════════════════════════════════════════════
+
+📋 DO YOU HAVE:
+
+[ ] Android Studio installed? OR
+    Command-line Android SDK installed?
+
+[ ] JDK 17 or higher installed?
+    Check: Open Command Prompt → type: java -version
+    Should see: "openjdk 17" or "java version "1.8.x""
+
+[ ] Android SDK installed?
+    Default location: C:\Users\ADMIN\AppData\Local\Android\Sdk
+    Check: Does this folder exist?
+
+[ ] Environment variables set? (Only if using command line)
+    - JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.x+xxx
+    - ANDROID_HOME = C:\Users\ADMIN\AppData\Local\Android\Sdk
+    - Path includes: %JAVA_HOME%\bin and %ANDROID_HOME%\platform-tools
+
+═══════════════════════════════════════════════════════════════════
+
+🔧 IF YOU DON'T HAVE THESE:
+
+→ INSTALL ANDROID STUDIO (Easiest - includes everything!)
+  1. Download from: https://developer.android.com/studio
+  2. Run installer
+  3. Open project in Android Studio
+  4. Build APK from menu: Build → Build APK(s)
+
+→ NO ANDROID STUDIO? Install SDK command-line tools:
+  1. Download: https://developer.android.com/studio#command-tools
+  2. Extract to C:\Android\cmdline-tools
+  3. Run in Command Prompt:
+     cd C:\Android\cmdline-tools\latest\bin
+     sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+
+═══════════════════════════════════════════════════════════════════
+
+✅ READY TO BUILD:
+
+1. Open Command Prompt in project folder:
+   cd C:\Users\ADMIN\Desktop\My_new__app
+
+2. Run:
+   gradlew.bat assembleDebug
+
+3. Find APK here:
+   app\build\outputs\apk\debug\app-debug.apk
+
+4. Copy to phone and install!
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️  NOTE FOR TESTING:
+
+The app will work WITHOUT Google API setup for basic features:
+- ✅ Create/Edit/Delete todos
+- ✅ Set dates and priorities
+- ✅ Detect phone numbers
+- ✅ Call button
+- ✅ Call recording (device-dependent)
+- ✅ Local storage
+
+You'll need Google API setup ONLY for:
+- 📅 Calendar sync
+- ☁️  Drive save
+
+So you can test most features right after building! 👍
+
+═══════════════════════════════════════════════════════════════════
+
+📞 Need help? Check:
+- BUILD_AND_INSTALL_GUIDE.txt (detailed guide)
+- README.md (full documentation with Google API setup)
+
+═══════════════════════════════════════════════════════════════════
